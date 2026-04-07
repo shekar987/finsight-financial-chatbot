@@ -1,0 +1,51 @@
+============================================================
+Q: What is the total revenue?
+
+Total revenue for the most recent fiscal year (FY2023):
+  • Apple:     $383,285M
+  • Microsoft: $211,915M
+  • Tesla:     $96,773M
+
+============================================================
+Q: How has net income changed over the last year?
+
+Net income change from FY2022 to FY2023:
+  • Microsoft: net income decreased by $377M (-0.5%) from $72,738M to $72,361M
+  • Apple: net income decreased by $2,808M (-2.8%) from $99,803M to $96,995M
+  • Tesla: net income increased by $2,441M (+19.4%) from $12,556M to $14,997M
+
+============================================================
+Q: What are the total assets?
+
+Total assets for the most recent fiscal year (FY2023):
+  • Microsoft: $411,976M
+  • Apple:     $352,583M
+  • Tesla:     $106,618M
+
+============================================================
+Q: How has revenue grown over the last three years?
+
+Revenue growth from FY2021 to FY2023:
+  • Microsoft: $168,088M → $211,915M (+26.1% total growth)
+  • Apple: $365,817M → $383,285M (+4.8% total growth)
+  • Tesla: $53,823M → $96,773M (+79.8% total growth)
+
+============================================================
+Q: What is the cash flow from operating activities?
+
+Cash flow from operating activities for FY2023:
+  • Apple:     $110,543M
+  • Microsoft: $87,582M
+  • Tesla:     $13,256M
+
+============================================================
+Q: What is the meaning of life?
+
+Sorry, I can only provide information on predefined queries.
+Try one of these:
+  1. What is the total revenue?
+  2. How has net income changed over the last year?
+  3. What are the total assets?
+  4. How has revenue grown over the last three years?
+  5. What is the cash flow from operating activities?
+
